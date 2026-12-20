@@ -1,0 +1,226 @@
+.nav {
+    position: sticky;
+    top: 0;
+}
+.titre h1 {
+    color: white;
+    font-family:monospace;
+    transform: translateX(-30px);
+}
+
+
+.titre li {
+    list-style: none;
+}
+.titre ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    transform: translate(10px,10px);
+}
+.text {
+    transform: translate(18px, 6px);
+}
+.titre {
+    background-color: #0E0F19;
+
+    width: 100vw;
+
+}
+.titre img {
+    transform: translate(23px,-3px);
+    border-radius: 50px;
+    animation: amine 2s ease-in-out 1;
+}
+@keyframes amine {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+.titre ul  a {
+    color: white;
+}
+/*   END NAVBAR   */
+
+
+/* start Home */
+.home {
+    background-color: #0E0F19;
+    padding: 90px 0px;
+}
+.logo img {
+    border-radius: 50%;
+    border: 10px solid #555;
+    object-fit: cover;
+}
+.row i {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    transform: translateY(5px);
+}
+.cover-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.cover-text h1:first-of-type {
+    font-weight: 600;
+    font-size: 30px;
+}
+.row i:nth-last-of-type(3) {
+    transform: translate(174px, 13px);
+}
+.row i:nth-last-of-type(2) {
+    transform: translate(184px, 13px);
+}
+
+.row i:nth-last-of-type(1) {
+    transform: translate(194px, 13px);
+}
+.home .mok #sami {
+    transform: translate(3px,4px);
+}
+/* End home */
+
+
+/* Start about */
+.about-img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    border-radius: 20px;
+    display: block;
+    transform: translateY(-90px);
+    
+}
+.about {
+    padding: 90px 0;
+    background-color: #1a1f22;
+}
+.about .about-subtitle{
+    font-weight: 400;
+    font-size: 28px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+.about .about-title {
+    font-size: 65px;
+    font-weight: 700;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin-top: 32px;
+}
+.about .about-desc {
+    font-size: 16px;
+    margin-top: 16px;
+    color: #5c5c5c !important;
+
+}
+.languages {
+    background-color: #102a3c;
+}
+/* End languages */
+
+
+
+/*  start languages */
+
+.serv {
+    background-color: #1a1f22;
+    padding: 90px 0;
+}
+.serv .row i {
+    transform: translateX(160px) translateY(20px);
+}
+.serv .text h6 {
+    transform: translate(10px, -57px);
+}
+.serv .text h1 {
+    transform: translate(17px, -49px);
+}
+.serv .row p {
+    font-weight: bold;
+    color: gray;
+}
+.serv .row .item1 {
+    border-right: 1px solid #F7B940;
+    border-bottom: 1px solid #F7B940;
+}
+.serv .row .item2 {
+    border-bottom: 1px solid #F7B940;
+
+}
+.serv .row .item3 {
+    border-left: 1px solid #F7B940;
+}
+.services-items{
+    transition: 0.4s;
+}
+.serv .row .services-items:hover{
+    background-color: #F7B940;
+
+}
+.projects {
+    background-color: #102a3c;
+    padding: 90px 0;
+}
+.projects h1 {
+    margin-top: 6px;
+}
+.projects .row i {
+    transform: translate(4px,-3px);
+    
+}
+.projects .row .h1 {
+    font-weight: bold;
+}
+/* Start portfoli */
+.portfolio {
+    background-color: #1a1f22;
+    padding: 80px 0;
+}
+/* End portflio */
+
+
+
+/* Start contact */
+.contact .container img {
+    width: 250px;
+}
+
+.contact {
+    background-color: #102a3c;
+    padding: 80px 0;
+}
+.contact .text {
+    transform: translateY(-50px) translateX(120px);
+}
+.contact button {
+    width: 150px;
+    height: 60px;
+    transform: translateX(20px);
+}
+.footer {
+    background-color: #3b0525;
+    padding: 20px 0;
+
+}
+.footer p {
+    color: white;
+}
+
+
+
+
+
+
+
+
+
+html {
+    scroll-behavior: smooth;
+}
